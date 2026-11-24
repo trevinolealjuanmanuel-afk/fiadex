@@ -1,0 +1,309 @@
+:root {
+    --indigo-principal: #4B0082;
+    --indigo-oscuro: #320058;
+    --indigo-suave: #F3E8FF;
+    --fondo-gris: #F8FAFC;
+    --blanco: #FFFFFF;
+    --texto-oscuro: #1E293B;
+    --texto-gris: #64748B;
+    --verde-ok: #10B981;
+    --rojo-alerta: #EF4444;
+    --ambar-aviso: #F59E0B;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: var(--fondo-gris);
+    color: var(--texto-oscuro);
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(135deg, var(--indigo-principal), var(--indigo-oscuro));
+    color: var(--blanco);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(75, 0, 130, 0.2);
+}
+
+.navbar h1 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+}
+
+.nav-links a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.nav-links a:hover, .nav-links a.activo {
+    background: rgba(255,255,255,0.18);
+    color: var(--blanco);
+}
+
+.contenedor {
+    max-width: 1150px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.grid-resumen {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.tarjeta {
+    background: var(--blanco);
+    border-radius: 14px;
+    padding: 1.5rem;
+    border-top: 4px solid var(--indigo-principal);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(75, 0, 130, 0.12);
+}
+
+.tarjeta h2, .tarjeta h3 {
+    color: var(--indigo-principal);
+    margin-bottom: 0.8rem;
+}
+
+.cifra-fintech {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--texto-oscuro);
+    letter-spacing: -0.5px;
+}
+
+.grupo-input {
+    margin-bottom: 1rem;
+}
+
+.grupo-input label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+    color: var(--texto-oscuro);
+}
+
+input, select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1.5px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--indigo-principal);
+    box-shadow: 0 0 0 3px rgba(75, 0, 130, 0.15);
+}
+
+.btn {
+    background: var(--indigo-principal);
+    color: var(--blanco);
+    border: none;
+    padding: 0.75rem 1.4rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.12s ease;
+}
+
+.btn:hover {
+    background: var(--indigo-oscuro);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn-verde { background: var(--verde-ok); }
+.btn-verde:hover { background: #059669; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th {
+    background: var(--indigo-principal);
+    color: var(--blanco);
+    text-align: left;
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+}
+
+td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid #E2E8F0;
+    font-size: 0.95rem;
+}
+
+tr:hover td {
+    background-color: #FAF5FF;
+}
+
+.barra-credito {
+    width: 100%;
+    height: 8px;
+    background: #E2E8F0;
+    border-radius: 999px;
+    overflow: hidden;
+    margin-top: 6px;
+}
+
+.barra-progreso {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.badge-bloqueado {
+    background: #FEE2E2;
+    color: var(--rojo-alerta);
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #240046 0%, #4B0082 100%);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background: var(--blanco);
+    padding: 2.2rem;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    animation: entrarSuave 0.35s ease;
+}
+
+@keyframes entrarSuave {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Contenedor 3D para tarjetas giratorias */
+.flip-contenedor {
+    perspective: 1200px;
+    position: relative;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-style: preserve-3d;
+}
+
+/* Contenedor 3D para tarjetas giratorias */
+.flip-contenedor {
+    perspective: 1200px;
+    position: relative;
+}
+
+.flip-inner {
+    position: relative;
+    width: 100%;
+    transition: transform 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-style: preserve-3d;
+}
+
+.flip-contenedor.girada .flip-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-cara {
+    width: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+/* Evita que el hover de .tarjeta choque con el giro 3D */
+.flip-cara:hover {
+    transform: none;
+}
+
+.flip-reverso:hover {
+    transform: rotateY(180deg);
+}
+
+.flip-reverso {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    background: #1E1B4B; /* Índigo muy oscuro, misma familia de #4B0082 */
+    color: #F8FAFC;
+    border: 2px solid #818CF8; /* Azul-Índigo luminoso (análogo) */
+    box-shadow: 0 0 22px rgba(129, 140, 248, 0.4);
+}
+
+.flip-reverso h2 {
+    color: #A5B4FC;
+}
+
+.flip-reverso label {
+    color: #E0E7FF;
+}
+
+/* Partículas dinámicas en armonía con el índigo */
+.particula-azul {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: #818CF8;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #6366F1, 0 0 18px #A5B4FC;
+    pointer-events: none;
+    z-index: 999;
+    transform: translateZ(50px);
+    animation: volarParticula 0.85s cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+}
+
+@keyframes volarParticula {
+    0% { 
+        opacity: 1;
+        transform: translateZ(50px) translate(0, 0) scale(1); 
+    }
+    100% { 
+        opacity: 0; 
+        transform: translateZ(50px) translate(var(--dx), var(--dy)) scale(0.1); 
+    }
+}
