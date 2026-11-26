@@ -37,12 +37,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acceso Administrador | Tridente DP</title>
+    <title>Acceso Administrador | FIADEX</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body class="login-body">
     <div class="login-card">
-        <h2 style="color: var(--indigo-principal); text-align: center; margin-bottom: 0.3rem;">Tridente DP</h2>
+        <h2 style="color: var(--indigo-principal); text-align: center; margin-bottom: 0.3rem;">FIADEX</h2>
         <p style="text-align: center; color: var(--texto-gris); font-size: 0.9rem; margin-bottom: 1.5rem;">Control de Fiados • Acceso Administrador</p>
 
         <?php if ($error): ?>

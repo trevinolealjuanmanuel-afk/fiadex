@@ -58,7 +58,7 @@ $productos = $conn->query("SELECT * FROM productos ORDER BY nombre ASC");
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Productos | Tridente DP</title>
+    <title>Productos | FIADEX</title>
     <link rel="stylesheet" href="estilos.css">
     <style>
         .layout-productos {
@@ -101,7 +101,7 @@ $productos = $conn->query("SELECT * FROM productos ORDER BY nombre ASC");
 <body>
 
     <nav class="navbar">
-        <div class="nav-marca">Tridente DP | Control de Fiados</div>
+        <div class="nav-marca">FIADEX | Control de Fiados</div>
         <div class="nav-links">
             <a href="panel.php">Panel</a>
             <a href="clientes.php">Clientes</a>

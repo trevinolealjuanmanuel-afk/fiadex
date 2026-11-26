@@ -128,12 +128,12 @@ $movimientos = $conn->query("
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Panel Principal | Tridente DP</title>
+    <title>Panel Principal | FIADEX</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
     <nav class="navbar">
-        <h1>Tridente DP | Control de Fiados</h1>
+        <h1>FIADEX | Control de Fiados</h1>
         <div class="nav-links">
             <a href="panel.php" class="activo">Panel</a>
             <a href="clientes.php">Clientes</a>
