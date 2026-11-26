@@ -1,5 +1,5 @@
 CREATE DATABASE IF NOT EXISTS tridente_dp CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE tridente_dp;
+USE FIDEX;
 
 CREATE TABLE administradores (
     id_admin INT AUTO_INCREMENT PRIMARY KEY,
