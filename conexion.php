@@ -2,7 +2,7 @@
 $host = "localhost";
 $usuario = "root";
 $contrasena = "";
-$base_datos = "FIADEX";
+$base_datos = "fiadex";
 
 $conn = new mysqli($host, $usuario, $contrasena, $base_datos);
 

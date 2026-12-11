@@ -159,7 +159,7 @@ $productos = $conn->query("SELECT * FROM productos ORDER BY nombre ASC");
                         <tr>
                             <td>
                                 <strong><?php echo htmlspecialchars($p['nombre']); ?></strong>
-                                <?php if ($p['stock'] <= 3): ?>
+                                <?php if ($p['stock'] <= 10): ?>
                                     <span style="background: #FEE2E2; color: #DC2626; font-size: 0.75rem; padding: 2px 6px; border-radius: 4px; margin-left: 6px;">Bajo</span>
                                 <?php endif; ?>
                             </td>
